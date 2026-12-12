@@ -1,3 +1,4 @@
 [
-  {"url":"https://oli-eisenbahn.github.io/minitidalsamples/oliguitar/guitar1EF.wav","type":"Audio","bank":"oliguitar","n":0}
+  {"url":"oliguitar/guitar1EF.wav","type":"audio","bank":"oliguitar","n":0},
+  {"url":"oliguitar/guitar2EF.wav","type":"audio","bank":"oliguitar","n":1}
 ]
